@@ -1,0 +1,18 @@
+﻿{
+    "id":  "base_work_record",
+    "pluginKey":  "@official-plugins/feishu-bitable",
+    "pluginVersion":  "1.0.33",
+    "name":  "用户自定义明细子表（可选）",
+    "description":  "可选绑定的第二张多维表格子表",
+    "icon":  "https://lf3-static.bytednsdoc.com/obj/eden-cn/fzgeh7nuhfboznulog/bitable.svg",
+    "paramsSchema":  {
+
+                     },
+    "formValue":  {
+                      "appToken":  "{{USER_BITABLE_APP_TOKEN}}",
+                      "tableID":  "{{USER_BITABLE_TABLE_ID}}",
+                      "fields":  [
+
+                                 ]
+                  }
+}

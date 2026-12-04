@@ -1,0 +1,71 @@
+{
+  "id": "base_daily_review",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.33",
+  "name": "用户自定义主多维表格",
+  "description": "绑定用户自己的任意飞书多维表格（作为主数据自动解析字段并驱动分析报告、待办与 AI 助手）",
+  "icon": "https://lf3-static.bytednsdoc.com/obj/eden-cn/fzgeh7nuhfboznulog/bitable.svg",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "NEIdbGhB0aueRDsxTBDcUVponFe",
+    "tableID": "tblTEEoVxN2yQ5cC",
+    "fields": [
+      {
+        "id": "fldmfc6NpA",
+        "name": "工作事项",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": true,
+        "enumValues": []
+      },
+      {
+        "id": "fldEGRGJTd",
+        "name": "日期",
+        "type": 5,
+        "bizType": "DateTime",
+        "readable": true,
+        "writeable": true,
+        "enumValues": []
+      },
+      {
+        "id": "fldd4MUshf",
+        "name": "状态",
+        "type": 3,
+        "bizType": "SingleSelect",
+        "readable": true,
+        "writeable": true,
+        "enumValues": [
+          "未开始",
+          "进行中",
+          "已完成"
+        ]
+      },
+      {
+        "id": "fldjMurT4b",
+        "name": "优先级",
+        "type": 3,
+        "bizType": "SingleSelect",
+        "readable": true,
+        "writeable": true,
+        "enumValues": [
+          "高",
+          "中",
+          "低"
+        ]
+      },
+      {
+        "id": "fldvuOVjOu",
+        "name": "时长（小时）",
+        "type": 2,
+        "bizType": "Number",
+        "readable": true,
+        "writeable": true,
+        "enumValues": []
+      }
+    ]
+  },
+  "createdAt": 1795073157317,
+  "updatedAt": 1795073157317,
+  "createdBy": 0
+}

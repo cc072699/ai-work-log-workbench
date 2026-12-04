@@ -1,0 +1,111 @@
+{
+  "id": "base_daily_review",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.33",
+  "name": "每日复盘源表",
+  "description": "读取多维表格「每日工作复盘（自动生成）」中「每日复盘」表，只读",
+  "icon": "https://lf3-static.bytednsdoc.com/obj/eden-cn/fzgeh7nuhfboznulog/bitable.svg",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "SxZ0bGwf0ayUbVszFxtcaBlqnVe",
+    "tableID": "tblAIPcbdrcyVpGD",
+    "fields": [
+      {
+        "id": "fldQhbG0hT",
+        "name": "复盘标题",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "flduNhYMXP",
+        "name": "日期",
+        "type": 5,
+        "bizType": "DateTime",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fldwGjFopg",
+        "name": "今天做完的",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fldTaODXIj",
+        "name": "还欠着的",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fld7ZVC0tf",
+        "name": "明天先做三件",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fld8KqArnb",
+        "name": "完成数",
+        "type": 2,
+        "bizType": "Number",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fldxKTlGXk",
+        "name": "遗留数",
+        "type": 2,
+        "bizType": "Number",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fldKznfnE9",
+        "name": "推送状态",
+        "type": 3,
+        "bizType": "SingleSelect",
+        "readable": true,
+        "writeable": false,
+        "enumValues": [
+          "待推送",
+          "已推送"
+        ]
+      },
+      {
+        "id": "fldJevA20M",
+        "name": "接收人",
+        "type": 11,
+        "bizType": "User",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fldMqDHFz4",
+        "name": "生成时间",
+        "type": 5,
+        "bizType": "DateTime",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      }
+    ]
+  },
+  "createdAt": 1795004900549,
+  "updatedAt": 1795004900549,
+  "createdBy": 0
+}

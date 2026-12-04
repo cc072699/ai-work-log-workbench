@@ -1,0 +1,90 @@
+{
+  "id": "base_tracked_todo",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.33",
+  "name": "待办跟踪源表",
+  "description": "读取多维表格「每日工作复盘（自动生成）」中「待办跟踪」表，只读",
+  "icon": "https://lf3-static.bytednsdoc.com/obj/eden-cn/fzgeh7nuhfboznulog/bitable.svg",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "SxZ0bGwf0ayUbVszFxtcaBlqnVe",
+    "tableID": "tbl9lwfcXdLowhgS",
+    "fields": [
+      {
+        "id": "fldGo0pzyB",
+        "name": "待办",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fldOrGd11S",
+        "name": "来源",
+        "type": 3,
+        "bizType": "SingleSelect",
+        "readable": true,
+        "writeable": false,
+        "enumValues": [
+          "飞书任务",
+          "消息",
+          "会议",
+          "手动"
+        ]
+      },
+      {
+        "id": "fldokEoc2m",
+        "name": "截止日期",
+        "type": 5,
+        "bizType": "DateTime",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fld3oE4zxF",
+        "name": "状态",
+        "type": 3,
+        "bizType": "SingleSelect",
+        "readable": true,
+        "writeable": false,
+        "enumValues": [
+          "未开始",
+          "进行中",
+          "已完成"
+        ]
+      },
+      {
+        "id": "fldHnoGVvi",
+        "name": "逾期天数",
+        "type": 2,
+        "bizType": "Number",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fldwZhAlj3",
+        "name": "负责人",
+        "type": 11,
+        "bizType": "User",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fld7PX3dWn",
+        "name": "链接",
+        "type": 15,
+        "bizType": "Url",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      }
+    ]
+  },
+  "createdAt": 1795004900601,
+  "updatedAt": 1795004900601,
+  "createdBy": 0
+}

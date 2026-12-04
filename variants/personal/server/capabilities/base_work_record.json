@@ -1,0 +1,110 @@
+{
+  "id": "base_work_record",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.33",
+  "name": "工作记录源表",
+  "description": "读取多维表格「每日工作复盘（自动生成）」中「工作记录」表，只读",
+  "icon": "https://lf3-static.bytednsdoc.com/obj/eden-cn/fzgeh7nuhfboznulog/bitable.svg",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "SxZ0bGwf0ayUbVszFxtcaBlqnVe",
+    "tableID": "tblw7nb36xu1mRcK",
+    "fields": [
+      {
+        "id": "fldFtvBee4",
+        "name": "事项",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fldt1S2psr",
+        "name": "日期",
+        "type": 5,
+        "bizType": "DateTime",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fldpZLkkE0",
+        "name": "发生时间",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fldOqlAQwZ",
+        "name": "类型",
+        "type": 3,
+        "bizType": "SingleSelect",
+        "readable": true,
+        "writeable": false,
+        "enumValues": [
+          "会议",
+          "文档",
+          "消息",
+          "任务",
+          "其他"
+        ]
+      },
+      {
+        "id": "fldHHtulKq",
+        "name": "来源",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fldFz4KqVN",
+        "name": "证据链接",
+        "type": 15,
+        "bizType": "Url",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fld7YOdAYe",
+        "name": "关联对象",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fld8QkZQOL",
+        "name": "我的动作",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false,
+        "enumValues": []
+      },
+      {
+        "id": "fldPx2VQMz",
+        "name": "状态",
+        "type": 3,
+        "bizType": "SingleSelect",
+        "readable": true,
+        "writeable": false,
+        "enumValues": [
+          "推进中",
+          "等回复",
+          "卡住",
+          "已完成"
+        ]
+      }
+    ]
+  },
+  "createdAt": 1795004900534,
+  "updatedAt": 1795004900534,
+  "createdBy": 0
+}

@@ -1,0 +1,18 @@
+﻿{
+    "id":  "base_daily_review",
+    "pluginKey":  "@official-plugins/feishu-bitable",
+    "pluginVersion":  "1.0.33",
+    "name":  "用户自定义主多维表格",
+    "description":  "绑定用户自己的任意飞书多维表格（作为主数据自动解析字段并驱动分析报告、待办与 AI 助手）",
+    "icon":  "https://lf3-static.bytednsdoc.com/obj/eden-cn/fzgeh7nuhfboznulog/bitable.svg",
+    "paramsSchema":  {
+
+                     },
+    "formValue":  {
+                      "appToken":  "{{USER_BITABLE_APP_TOKEN}}",
+                      "tableID":  "{{USER_BITABLE_TABLE_ID}}",
+                      "fields":  [
+
+                                 ]
+                  }
+}
