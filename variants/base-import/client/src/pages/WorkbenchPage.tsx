@@ -165,7 +165,7 @@ export default function WorkbenchPage() {
   if (loading) {
     return (
       <div className="min-h-screen bg-[#F6F5F1] flex items-center justify-center text-sm text-stone-500">
-        正在加载汇黎服饰 · 飞书妙搭智能工作台...
+        正在加载飞书妙搭智能工作台...
       </div>
     );
   }
@@ -189,7 +189,7 @@ export default function WorkbenchPage() {
     );
   }
 
-  const displayName = data.profile?.name || '汇黎同事';
+  const displayName = data.profile?.name || '工作台用户';
   const profile = { ...data.profile, name: displayName };
   const pendingCount = (data.todos || []).filter((t: any) => t.status !== 'done').length;
   const notesCount = (data.notes || []).length;
@@ -271,7 +271,7 @@ export default function WorkbenchPage() {
           </div>
           <div className="min-w-0">
             <div className="font-semibold text-sm text-stone-900 truncate">{displayName}的工作台</div>
-            <div className="text-[10px] text-stone-500 truncate">{profile.role || '汇黎服饰'}</div>
+            <div className="text-[10px] text-stone-500 truncate">{profile.role || '服装业务'}</div>
           </div>
         </button>
         <div className="flex items-center gap-1.5 shrink-0">
@@ -309,7 +309,7 @@ export default function WorkbenchPage() {
               </div>
               <div className="min-w-0">
                 <div className="font-semibold text-stone-900 text-sm truncate">{displayName}的工作台</div>
-                <div className="text-[11px] text-stone-500 truncate">{profile.role || '汇黎服饰'}</div>
+                <div className="text-[11px] text-stone-500 truncate">{profile.role || '服装业务'}</div>
               </div>
             </button>
           </div>
@@ -1325,7 +1325,7 @@ function AssistantSection({ data, onSendChat }: any) {
         .join('\n');
 
       const prompt = [
-        '你是「汇黎专属 AI 工作助手」，具备真正的数据分析、归纳推理与工作规划能力。',
+        '你是「AI 工作助手」，具备真正的数据分析、归纳推理与工作规划能力。',
         '请仔细阅读下方用户的【飞书多维表格主数据】和【近期对话】，针对用户的提问进行深度思考与个性化回答：',
         '- 不要机械复读或硬拼固定模板，要真正理解用户想解决什么问题、分析数据之间的关联（如哪些事项长期逾期、哪些任务存在依赖或风险、本周工作重心变化等）。',
         '- 回答要观点明确、有逻辑、有针对性，直接给出可落地的建议或梳理后的成文内容。',
@@ -1376,7 +1376,7 @@ function AssistantSection({ data, onSendChat }: any) {
             <Sparkles className="w-5 h-5" />
           </div>
           <div className="min-w-0">
-            <h1 className="text-sm font-bold text-stone-900">汇黎专属 AI 工作助手</h1>
+            <h1 className="text-sm font-bold text-stone-900">AI 工作助手</h1>
             <p className="text-[11px] text-stone-500 truncate">
               已实时关联「{profile?.name}」的多维表格主数据（{reviewCount} 份报告 · {workCount} 条记录 · {todoCount} 项待办）与随手记
             </p>
@@ -1630,7 +1630,7 @@ function SettingsSection({ profile, onUpdateProfile }: any) {
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
           {[
-            { id: 'atelier', label: '汇黎工坊实景（默认）' },
+            { id: 'atelier', label: '工坊实景（默认）' },
             { id: 'warm-gradient', label: '极简暖棕渐变' },
             { id: 'custom', label: '自定义图片链接' },
           ].map((opt) => (

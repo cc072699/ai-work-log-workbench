@@ -50,7 +50,7 @@ const Layout = () => {
         {/* App name */}
         <div className="flex h-16 items-center justify-between border-b border-[var(--sidebar-border)] px-5">
           <h1 className="font-display text-[18px] tracking-tight text-[var(--sidebar-foreground)]">
-            汇黎智能工作台
+            智能工作台
           </h1>
           <button
             type="button"
@@ -97,7 +97,7 @@ const Layout = () => {
           >
             <Menu className="h-5 w-5" />
           </button>
-          <h1 className="ml-3 font-display text-[16px]">汇黎智能工作台</h1>
+          <h1 className="ml-3 font-display text-[16px]">智能工作台</h1>
         </header>
 
         {/* Page content */}
